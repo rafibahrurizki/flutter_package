@@ -11,7 +11,7 @@ environment:
 
 dependencies:
   args: ^2.7.0
-  asn1lib: ^1.6.7
+  asn1lib: ^1.6.9
   clock: ^1.1.3
   crypto: ^3.0.8
   pointycastle: ^4.0.0
